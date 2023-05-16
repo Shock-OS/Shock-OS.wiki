@@ -1,0 +1,5 @@
+- Finish and polish Shockware Center
+- Create theme/icons/cursors installer
+- Possibly redesign theme selector
+- Possibly create a plymouth splash screen selector/installer
+- Create Backup & Restore
