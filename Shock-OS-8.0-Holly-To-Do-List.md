@@ -1,5 +1,7 @@
 - Finish and polish Shockware Center
 - Create theme/icons/cursors installer
-- Possibly redesign theme selector
+- Redesign theme selector
+  - All themes, Shock OS and third party, in one app
+  - Another app to install/remove themes
 - Possibly create a plymouth splash screen selector/installer
 - Create Backup & Restore
